@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of RingGuard Pro",
+  "description": "Professional AI-powered boxing judge and commentator. Features archival analysis and a Live Arena for real-time judging and play-by-play commentary.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
